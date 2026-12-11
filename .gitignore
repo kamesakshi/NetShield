@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large dataset files - download separately (see README)
+data/*.txt
+data/*.csv
+data/*.arff
+data/*.zip
+
+# Local scan history (created when you run the app)
+data/*.db
+*.db
+
+# Trained model - re-create with: python -m src.train_model
+models/*.pkl
+
+# Generated results (keep the PNG summary, ignore the machine-specific JSON)
+reports/evaluation_results.json
+
+# Secrets (none are used, but never commit them)
+.env
+*.key
